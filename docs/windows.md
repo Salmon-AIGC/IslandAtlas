@@ -1,15 +1,23 @@
-# Windows PC 安裝手冊 · Beta v2.3
+# Windows PC 安裝手冊 · Beta v2.4
 
-[下載完整遊戲](https://github.com/Salmon-AIGC/IslandAtlas/releases/download/beta-v2.3/IslandAtlas-Beta-v2.3-Windows-x64.zip)　·　[版本頁](https://github.com/Salmon-AIGC/IslandAtlas/releases/tag/beta-v2.3)　·　[第一次出發](story-play.md)
+[下載 Windows 啟動器](https://github.com/Salmon-AIGC/IslandAtlas/releases/download/launcher-v1.0.0/IslandAtlas-Launcher.exe)　·　[更新紀錄](https://github.com/Salmon-AIGC/IslandAtlas/releases/tag/beta-v2.4)　·　[第一次出發](story-play.md)
 
 ## 安裝與存檔
 
-1. 下載 **IslandAtlas-Beta-v2.3-Windows-x64.zip**（422.5 MiB）。建議預留至少 3 GB 給壓縮檔、程式、介面快取及相片。
-2. 核對檔名和下方校驗值，用 Windows「解壓縮全部」解開。開啟 **IslandAtlas.exe**，保留同目錄檔案。無需安裝遊戲伺服器、登入或取得系統管理員權限。
-3. 第一次先看「設定」中的顯示卡與自動偵測結果。標題畫面選「主線旅程」或「自由探索」。按 Esc 可返回，建議在已下車、角色站妥且畫面沒有寫入提示時離開。
-4. 升級請解壓到新的資料夾。存檔與相簿在同一 Windows 帳戶的 `%LOCALAPPDATA%\IslandAtlas\PC`，請保留其中的 Interface 和 Lives。每個人生只能從最新進度往下走。相簿最多保留 512 張，每頁 12 張。
+1. 在同一 Windows 帳戶開啟 **IslandAtlas-Launcher.exe**。第一次可用「選擇安裝位置」指定本機磁碟，選取的資料夾下會建立 `IslandAtlasGames`。預設在 `%LOCALAPPDATA%\IslandAtlas\Launcher`。請保留這個啟動器，建議預留 3 GB 供更新和相片使用。
+2. 按「下載並遊玩」。GitHub 會傳送 443.1 MB 遊戲資源，啟動器自動解壓、校驗、啟動。下載時可暫停再繼續。地圖、角色和主線都已包含，無須額外下載地圖包。
+3. 遊玩前會再次檢查發行版本。出現「更新並遊玩」時，按一下即可下載新版本。以往手動解壓的版本保留在原處，第一次使用啟動器需要建立它自己的安裝，以後可沿用該位置。
+4. 安裝後先到「設定」檢查顯示卡和自動偵測結果。選「主線旅程」或「自由探索」。回到標題再關閉遊戲，避免中斷存檔。
 
-遇到儲存失敗，先檢查空間與資料夾的寫入權限，確認同帳戶只開一個遊戲視窗。讀取失敗請保留原檔。**不要公開上傳使用者目錄**，裡面可能含有個人檔名、相片、設定或語音憑證。
+存檔與相片在 `%LOCALAPPDATA%\IslandAtlas\PC`，與安裝目錄分離。請保留 Interface 與 Lives，每個人生只能接續最新進度。相簿可保存 512 張，每頁 12 張。**請勿公開整份帳戶資料或個人設定。**
+
+### 下載中斷、離線與修復
+
+- 下載中斷會保留已收到的資料。再次開始時會重查版本，若伺服器允許就從原處接續。已安裝版本與新版本分開存放，直到新檔案完整通過驗證才切換。
+- 已安裝且開啟啟動器時無法連線，可在本機檔案通過校驗後選「離線遊玩」。第一次安裝需要網路。發行簽章異常時請停止操作，等候發行站恢復。
+- 若檔案遺失或損壞，請結束執行中的遊戲，按「驗證與修復」。目前修復與更新會重新取得完整遊戲包。同版校驗通過時不會重複下載。
+- 顯示空間不足時，請保留存檔，釋放安裝磁碟的空間再試。遊戲安裝目錄、下載暫存與更新準備檔合計上限為 512 GB。玩家自己另存的檔案由玩家管理。
+- 啟動器只會聯絡 GitHub 讀取公開發行清單和遊戲包。需使用同一個啟動器檢查更新，直接執行舊版遊戲 EXE 不會呼叫啟動器。
 
 ### 在旅途中看表情
 
@@ -17,27 +25,33 @@
 
 交談沿用目前的畫質。流暢模式省下背景景深和額外反鋸齒，其他檔位會依渲染尺寸與顯卡支援選擇取樣。開啟動態調整時會根據連續畫面時間降低負載。所有檔位保有同一個角色身分、選項與故事。
 
+### 在圖鑑裡停住動作
+
+在主選單選「旅伴圖鑑」。拉近後按 **V** 換角度，按 **B** 換表情。**P** 暫停或繼續，句點鍵 **.** 定格並前進一格，**L** 切換四分之一速度。換表情或動作時會繼續播放。想看同一幀在不同光線下的樣子，可以直接按 **1、2、3**。**Home** 重設動作和距離。按 **Esc** 離開圖鑑。
+
 ### 第一次拍合照
 
 步行時和已經認識的旅伴站在同一層，按 **P → G**。按 **B** 可換表情，等旅伴就位，畫面顯示人數後按空白鍵。合照過程不改變旅伴原本的等候位置。若一直有人擋住鏡頭，試著轉動鏡頭、按 **R** 自動取景，或離開相機站到更寬敞的地方。[完整操作](story-play.md#留一張大家都在的照片)
 
 ### 如何核對下載
 
-在 ZIP 所在資料夾開啟 PowerShell，執行下列命令，比較 Hash 欄與底下的值。大小寫不影響結果。
+在啟動器所在資料夾開啟 PowerShell，執行下列命令。
 
 ```powershell
-Get-FileHash -LiteralPath '.\IslandAtlas-Beta-v2.3-Windows-x64.zip' -Algorithm SHA256
+Get-FileHash -LiteralPath '.\IslandAtlas-Launcher.exe' -Algorithm SHA256
 ```
 
-完整遊戲的 SHA-256 為 `8d12f109c05023e6d4b2ee2a3f9b98d083959317da73e8b6827d415377a4f67a`。
+啟動器 1.0.0 的 SHA-256 為 `fc59c10e106c2d7eedb6803daf5e1f5626df399d33f5a71f8bfd748907437413`。啟動器和遊戲 EXE 尚無 Windows Authenticode 發行者簽章，請保持系統安全保護開啟。若來源或校驗值不符，請勿執行。
 
-[完整校驗表](https://github.com/Salmon-AIGC/IslandAtlas/releases/download/beta-v2.3/SHA256SUMS.txt) 也包含可選地理資料包。本版未進行發行者數位簽章。請保持系統安全保護開啟。若來源或校驗值不符，請勿執行。
+啟動器先驗證遊戲清單的發行簽章，再核對下載大小和整包 SHA-256，解壓後逐一檢查所有檔案，再由遊戲本體複核世界與路網。Beta v2.4 遊戲包的 SHA-256 為 `5be1208cf410eb27580141158fdb570b570cf3dc21aa83aa9e5ceeda91a74b0d`。只有完成這些步驟後，啟動器才會把新版本設為目前版本。
 
-校驗成功後，可雙擊同資料夾的「驗證遊戲.cmd」，或在解壓後的遊戲目錄用 PowerShell 執行 `.\IslandAtlas.exe --verify`，檢查內容與路網完整性。
+### 地理資料與授權
+
+遊戲已含完整地理資料。如需研究或再利用，請見[發行頁的 MapData 附件](https://github.com/Salmon-AIGC/IslandAtlas/releases/tag/beta-v2.4)與其中的資料來源和授權。© [OpenStreetMap contributors](https://www.openstreetmap.org/copyright)。
 
 ## 執行環境與畫質
 
-支援的目標環境為 Windows 10／11 x64，顯示卡與驅動需支援 OpenGL 4.3。程式在本機用 Windows OpenGL 繪製 3D，以 Microsoft Edge WebView2 執行遊戲邏輯與介面。遊戲本體、地圖、角色及劇情已包含在 Windows ZIP 中，正常遊玩不用另外開瀏覽器。
+支援的目標環境為 Windows 10／11 x64，顯示卡與驅動需支援 OpenGL 4.3。程式在本機用 Windows OpenGL 繪製 3D，以 Microsoft Edge WebView2 執行遊戲邏輯與介面。遊戲本體、地圖、角色及劇情會由啟動器一併安裝，正常遊玩不用另外開瀏覽器。
 
 若缺少執行階段，請從 Microsoft 取得 [.NET Framework 4.8 Runtime](https://dotnet.microsoft.com/en-us/download/dotnet-framework/net48) 與 [WebView2 Evergreen Runtime](https://developer.microsoft.com/en-us/microsoft-edge/webview2/#download-section)。離線電腦請預先準備相應的安裝程式並安裝。
 
@@ -50,11 +64,9 @@ Get-FileHash -LiteralPath '.\IslandAtlas-Beta-v2.3-Windows-x64.zip' -Algorithm S
 
 ### 目前的測試結果
 
-在 i9-13900K、RTX 4090、驅動 610.88 上，用 Beta v2.3 候選版 rc07沿臺北忠孝東路往返 15 分鐘。視窗 1600 × 900、平衡畫質、上限 60 fps。原生視窗記錄 54,019 個畫面提交間隔，平均 60.00 fps。中位 16.60 ms，第 95 百分位 21.38 ms，第 99 百分位 23.46 ms，最慢 45.78 ms，沒有超過 50 ms 的間隔。每分鐘取樣均未觸發方塊人回退。
+在 i9-13900K、RTX 4090、驅動 610.88 上，用 Beta v2.4 封裝版沿臺北忠孝東路往返 15 分鐘。視窗 1600 × 900、平衡畫質、上限 60 fps。原生視窗記錄 54,022 個畫面提交間隔，平均 60.00 fps。中位 16.61 ms，第 95 百分位 21.26 ms，第 99 百分位 23.32 ms，最慢 46.49 ms，沒有超過 50 ms 的間隔。每分鐘取樣均未觸發方塊人回退。
 
-同一路線 v2.2 的第 99 百分位是 23.39 ms，最慢 49.76 ms，沒有超過 50 ms 的間隔。這組數據只反映這台電腦的這條路線，單次最慢幀會受背景活動與記憶體回收影響。
-
-最終版 rc08 調整了 Gemini 交談時交替眨眼的停頓及自動眨眼時機。四檔畫質共重測 48 次交談。長途步行的數據來自調整前的同版測試。
+同一路線 v2.3 的第 99 百分位是 23.46 ms，最慢 45.78 ms，沒有超過 50 ms 的間隔。這組數據只反映這台電腦的這條路線，單次最慢幀會受背景活動與記憶體回收影響。
 
 無法在所有硬體、場景和視窗模式保證相同結果。首次進入新環境的素材初始化、不同駕駛路線、顯示器更新率和背景負載都會影響體感。
 

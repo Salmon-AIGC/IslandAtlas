@@ -1,16 +1,36 @@
 # 全覽台灣 · IslandAtlas
 
-**Windows PC　／　Beta v2.3　／　繁體中文**
+**Windows PC　／　Beta v2.4　／　繁體中文**
 
 在臺北陪人走一段雨中的忠孝東路，到福隆吃個便當。回程在猴硐下車，聽貓橋上那位女孩說說她的地圖。
 
-**[下載 Windows x64 完整版（ZIP，422.5 MiB）](https://github.com/Salmon-AIGC/IslandAtlas/releases/download/beta-v2.3/IslandAtlas-Beta-v2.3-Windows-x64.zip)**　·　[版本說明](https://github.com/Salmon-AIGC/IslandAtlas/releases/tag/beta-v2.3)　·　[SHA-256 校驗檔](https://github.com/Salmon-AIGC/IslandAtlas/releases/download/beta-v2.3/SHA256SUMS.txt)
+**[下載 Windows 啟動器（EXE，550.4 KB）](https://github.com/Salmon-AIGC/IslandAtlas/releases/download/launcher-v1.0.0/IslandAtlas-Launcher.exe)**　·　[安裝與修復](docs/windows.md)　·　[更新紀錄](https://github.com/Salmon-AIGC/IslandAtlas/releases/tag/beta-v2.4)
 
-下載一個 Windows ZIP 就能玩。完整解壓縮後開啟 **IslandAtlas.exe**。遊戲已包含地圖、角色和故事，日常探索與主線皆可離線遊玩。
+開啟 **IslandAtlas-Launcher.exe**，可先選擇安裝位置，再按 **下載並遊玩**。啟動器會從 GitHub 取得遊戲（443.1 MB），下載後逐檔驗證並開啟遊戲。之後用同一個啟動器開始遊戲，就能自動檢查更新。既有人生可繼續使用。
+
+![全覽台灣 Windows 啟動器，海線晨光與列車主視覺](screenshots/launcher.png)
 
 ![福隆傍晚的石花凍攤和站前街景，Windows 實機畫面](screenshots/fulong.png)
 
 *福隆，傍晚五點。遊戲內第一人稱實拍。地圖 © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright)。*
+
+## 留住這一眼
+
+在標題畫面選 **旅伴圖鑑 → Gemini → 近看**。先按 **L** 放慢動作，試試「眨單眼」。正好是你喜歡的表情，就按 **P** 把她留在那一刻。按 **X** 繞到另一側，按 **3** 換成月色。
+
+![旅伴圖鑑裡停下動作，從斜側看 Gemini 貓娘](screenshots/moment.png)
+
+| 在圖鑑裡 | 操作 |
+| --- | --- |
+| 定格或繼續 | **P** |
+| 前進 1/30 秒 | **.** 或「下一格」 |
+| 正常與四分之一速度切換 | **L** |
+| 正面、斜側、側面 | **V**，按 **X** 換邊 |
+| 自然、淺笑、笑眼、眨單眼 | **B** |
+| 晨光、晚霞、月色 | **1、2、3** |
+| 隱藏介面、重設 | **H** 隱藏，**Home** 重設 |
+
+這次重畫了三位旅伴在側光下的輪廓。Gemini 藍紫色瀏海下的異色瞳、Claude 娘沿著髮梢收起來的臉頰、龍娘微微抬頭時的下巴，近看時都能一格一格看清楚。
 
 ## 金眼睛記出發，紅眼睛記回來
 
@@ -54,8 +74,6 @@
 | Claude 娘 | 先跟白喵門口那隻橘色方螃蟹說話。如果她突然變成紫色，留意魔法棒。 |
 | Gemini 貓娘 | 從猴硐車站走上貓橋，往貓村方向去。她手上有張透明地圖，只差幾道光。 |
 
-在標題畫面打開 **旅伴圖鑑**。按 B 切換自然、淺笑、笑眼和眨單眼。按 V 切換正面、斜側和側面，X 換邊，1 至 3 換光。
-
 靠近人物按 **E** 交談，按 **J** 找下一站。完成任一位旅伴的首卷後，按 **N** 打開長篇《歸途》。每位旅伴各有十二章，三條路在《還有一班車》的十二章合流。走完一章，記得回信箋逛逛，還能玩一局、讀一封回信。
 
 **一份存檔只往前走。** 重要選擇會先讓你確認。決定後，想試另一段人生，請在標題的「人生存檔」開新檔。原檔仍能接著玩。
@@ -65,12 +83,12 @@
 ## 開始之前
 
 - 使用 64 位元的 Windows 10 或 11、支援 OpenGL 4.3 的顯示卡與原廠驅動。需有 [.NET Framework 4.8](https://dotnet.microsoft.com/en-us/download/dotnet-framework/net48) 和 [Microsoft Edge WebView2 Evergreen](https://developer.microsoft.com/en-us/microsoft-edge/webview2/#download-section)。建議預留至少 3 GB 空間。
-- 本版為未簽章的測試版。請從此倉庫的 Releases 下載，核對檔名和校驗值，保留 Windows 安全防護。GitHub 自動產生的 Source code 壓縮檔只有發行說明和圖片。
+- 啟動器和遊戲 EXE 尚無 Windows 發行者簽章。請核對[啟動器 SHA-256](docs/windows.md#如何核對下載)並保持系統安全防護。遊戲資源另有發行清單簽章、整包與逐檔驗證。
 - 一般遊玩不需要帳號或金鑰。設定中的「龍娘語音陪伴（進階）」可選用自己的 OpenAI API Key，連網產生語音，會依實際用量計費。請勿在截圖或問題回報中留下金鑰。
 - 有些街廓、建築外觀、室內空間與人物故事是創作或推估。交通、店家及營業時間供遊戲體驗，現實出行請另查當地資訊。
 
 ## 地圖與來源
 
-[下載獨立地理資料包（可選）](https://github.com/Salmon-AIGC/IslandAtlas/releases/download/beta-v2.3/IslandAtlas-MapData-Beta-v2.3.zip)　·　[OpenStreetMap](https://www.openstreetmap.org/copyright)　·　[Overture Maps](https://overturemaps.org/)　·　[交通部觀光署景點資料](https://data.gov.tw/dataset/7777)
+[地理資料與授權](docs/windows.md#地理資料與授權)　·　[OpenStreetMap](https://www.openstreetmap.org/copyright)　·　[Overture Maps](https://overturemaps.org/)　·　[交通部觀光署景點資料](https://data.gov.tw/dataset/7777)
 
-本倉庫提供 Windows PC 版下載與玩家指南。地圖包內有機讀資料、步行路網、取材記錄、來源及讀取工具。OpenStreetMap 衍生資料庫以 [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/) 提供。請參閱隨附的「資料與授權.txt」及「來源」資料夾，分別確認每份資料的條件。角色、劇情、音樂及其他獨立創作各有其權利歸屬。
+GitHub Releases 存放遊戲資源及地圖資料。地圖包內有機讀資料、步行路網、取材記錄、來源及讀取工具。OpenStreetMap 衍生資料庫以 [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/) 提供。請參閱隨附的「資料與授權.txt」及「來源」資料夾，分別確認每份資料的條件。角色、劇情、音樂及其他獨立創作各有其權利歸屬。
