@@ -1,10 +1,10 @@
 # 全覽台灣 · IslandAtlas
 
-**Windows PC　／　Beta v2.4　／　繁體中文**
+**Windows PC　／　Beta v2.4.1　／　繁體中文**
 
 在臺北陪人走一段雨中的忠孝東路，到福隆吃個便當。回程在猴硐下車，聽貓橋上那位女孩說說她的地圖。
 
-**[下載 Windows 啟動器（EXE，550.4 KB）](https://github.com/Salmon-AIGC/IslandAtlas/releases/download/launcher-v1.0.0/IslandAtlas-Launcher.exe)**　·　[安裝與修復](docs/windows.md)　·　[更新紀錄](https://github.com/Salmon-AIGC/IslandAtlas/releases/tag/beta-v2.4)
+**[下載 Windows 啟動器（EXE，550.4 KB）](https://github.com/Salmon-AIGC/IslandAtlas/releases/download/launcher-v1.0.0/IslandAtlas-Launcher.exe)**　·　[安裝與修復](docs/windows.md)　·　[更新紀錄](https://github.com/Salmon-AIGC/IslandAtlas/releases/tag/beta-v2.4.1)
 
 開啟 **IslandAtlas-Launcher.exe**，可先選擇安裝位置，再按 **下載並遊玩**。啟動器會從 GitHub 取得遊戲（443.1 MB），下載後逐檔驗證並開啟遊戲。之後用同一個啟動器開始遊戲，就能自動檢查更新。既有人生可繼續使用。
 
@@ -30,7 +30,7 @@
 | 晨光、晚霞、月色 | **1、2、3** |
 | 隱藏介面、重設 | **H** 隱藏，**Home** 重設 |
 
-這次重畫了三位旅伴在側光下的輪廓。Gemini 藍紫色瀏海下的異色瞳、Claude 娘沿著髮梢收起來的臉頰、龍娘微微抬頭時的下巴，近看時都能一格一格看清楚。
+這次修順了 Claude 娘肩前的髮束，讓龍娘的耳尖往後收、低頭時瀏海也留出眼睛，調整了 Gemini 的雙髻和星形髮飾。Gemini 藍紫色瀏海下的異色瞳、Claude 娘沿著髮梢收起來的臉頰、龍娘微微抬頭時的下巴，近看時都能一格一格看清楚。
 
 ## 金眼睛記出發，紅眼睛記回來
 
@@ -58,7 +58,7 @@
 <details>
 <summary>打開一張猴硐的合照，包含旅伴後期造型</summary>
 
-![猴硐貓橋的四人合照，身後是車站和月台](screenshots/houtong.jpg)
+![猴硐貓橋的四人合照，左上是三盞貓燈，長凳上有一隻橘貓](screenshots/houtong.jpg)
 
 *直接取自遊戲內相簿。地圖 © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright)。*
 

@@ -1,12 +1,12 @@
-# Windows PC 安裝手冊 · Beta v2.4
+# Windows PC 安裝手冊 · Beta v2.4.1
 
-[下載 Windows 啟動器](https://github.com/Salmon-AIGC/IslandAtlas/releases/download/launcher-v1.0.0/IslandAtlas-Launcher.exe)　·　[更新紀錄](https://github.com/Salmon-AIGC/IslandAtlas/releases/tag/beta-v2.4)　·　[第一次出發](story-play.md)
+[下載 Windows 啟動器](https://github.com/Salmon-AIGC/IslandAtlas/releases/download/launcher-v1.0.0/IslandAtlas-Launcher.exe)　·　[更新紀錄](https://github.com/Salmon-AIGC/IslandAtlas/releases/tag/beta-v2.4.1)　·　[第一次出發](story-play.md)
 
 ## 安裝與存檔
 
-1. 在同一 Windows 帳戶開啟 **IslandAtlas-Launcher.exe**。第一次可用「選擇安裝位置」指定本機磁碟，選取的資料夾下會建立 `IslandAtlasGames`。預設在 `%LOCALAPPDATA%\IslandAtlas\Launcher`。請保留這個啟動器，建議預留 3 GB 供更新和相片使用。
+1. 在同一 Windows 帳戶開啟 **IslandAtlas-Launcher.exe**。第一次可用「選擇安裝位置」指定可寫入的本機資料夾，選取的資料夾下會建立 `IslandAtlasGames`。預設在 `%LOCALAPPDATA%\IslandAtlas\Launcher`。請保留這個啟動器，本版遊戲安裝後約 515.7 MB，首次安裝含暫存約需 966.8 MB。更新時會先保留上一版，建議預留 3 GB 供更新和相片使用。
 2. 按「下載並遊玩」。GitHub 會傳送 443.1 MB 遊戲資源，啟動器自動解壓、校驗、啟動。下載時可暫停再繼續。地圖、角色和主線都已包含，無須額外下載地圖包。
-3. 遊玩前會再次檢查發行版本。出現「更新並遊玩」時，按一下即可下載新版本。以往手動解壓的版本保留在原處，第一次使用啟動器需要建立它自己的安裝，以後可沿用該位置。
+3. 開啟啟動器時會查一次版本，按遊玩時還會再查。出現「更新並遊玩」時，按一下即可下載新版本。以往手動解壓的版本保留在原處，第一次使用啟動器需要建立它自己的安裝，以後可沿用該位置。
 4. 安裝後先到「設定」檢查顯示卡和自動偵測結果。選「主線旅程」或「自由探索」。回到標題再關閉遊戲，避免中斷存檔。
 
 存檔與相片在 `%LOCALAPPDATA%\IslandAtlas\PC`，與安裝目錄分離。請保留 Interface 與 Lives，每個人生只能接續最新進度。相簿可保存 512 張，每頁 12 張。**請勿公開整份帳戶資料或個人設定。**
@@ -14,10 +14,10 @@
 ### 下載中斷、離線與修復
 
 - 下載中斷會保留已收到的資料。再次開始時會重查版本，若伺服器允許就從原處接續。已安裝版本與新版本分開存放，直到新檔案完整通過驗證才切換。
-- 已安裝且開啟啟動器時無法連線，可在本機檔案通過校驗後選「離線遊玩」。第一次安裝需要網路。發行簽章異常時請停止操作，等候發行站恢復。
+- 已安裝的玩家如果連不上 GitHub，可以在本機檔案通過校驗後選「離線遊玩」。第一次安裝需要網路。若提示簽章無效、版本倒退或相同版號內容不一致，請停止操作並回報。
 - 若檔案遺失或損壞，請結束執行中的遊戲，按「驗證與修復」。目前修復與更新會重新取得完整遊戲包。同版校驗通過時不會重複下載。
 - 顯示空間不足時，請保留存檔，釋放安裝磁碟的空間再試。遊戲安裝目錄、下載暫存與更新準備檔合計上限為 512 GB。玩家自己另存的檔案由玩家管理。
-- 啟動器只會聯絡 GitHub 讀取公開發行清單和遊戲包。需使用同一個啟動器檢查更新，直接執行舊版遊戲 EXE 不會呼叫啟動器。
+- 從捷徑進入遊戲時，請將目標指向 `IslandAtlas-Launcher.exe`。直接執行舊版遊戲 EXE 會略過更新檢查。遊戲更新沿用同一個啟動器。如果啟動器本身有新版，請從 GitHub 首頁下載更新。
 
 ### 在旅途中看表情
 
@@ -43,11 +43,11 @@ Get-FileHash -LiteralPath '.\IslandAtlas-Launcher.exe' -Algorithm SHA256
 
 啟動器 1.0.0 的 SHA-256 為 `fc59c10e106c2d7eedb6803daf5e1f5626df399d33f5a71f8bfd748907437413`。啟動器和遊戲 EXE 尚無 Windows Authenticode 發行者簽章，請保持系統安全保護開啟。若來源或校驗值不符，請勿執行。
 
-啟動器先驗證遊戲清單的發行簽章，再核對下載大小和整包 SHA-256，解壓後逐一檢查所有檔案，再由遊戲本體複核世界與路網。Beta v2.4 遊戲包的 SHA-256 為 `5be1208cf410eb27580141158fdb570b570cf3dc21aa83aa9e5ceeda91a74b0d`。只有完成這些步驟後，啟動器才會把新版本設為目前版本。
+啟動器先驗證遊戲清單的發行簽章，再核對下載大小和整包 SHA-256，解壓後逐一檢查所有檔案，再由遊戲本體複核世界與路網。Beta v2.4.1 遊戲包的 SHA-256 為 `0f2ebf5f5400945bdf09cf8fd7f8546de32ed48fcb549feba3ae5724df2d87ba`。只有完成這些步驟後，啟動器才會把新版本設為目前版本。
 
 ### 地理資料與授權
 
-遊戲已含完整地理資料。如需研究或再利用，請見[發行頁的 MapData 附件](https://github.com/Salmon-AIGC/IslandAtlas/releases/tag/beta-v2.4)與其中的資料來源和授權。© [OpenStreetMap contributors](https://www.openstreetmap.org/copyright)。
+遊戲已含完整地理資料。如需研究或再利用，請見[發行頁的 MapData 附件](https://github.com/Salmon-AIGC/IslandAtlas/releases/tag/beta-v2.4.1)與其中的資料來源和授權。© [OpenStreetMap contributors](https://www.openstreetmap.org/copyright)。
 
 ## 執行環境與畫質
 
@@ -64,9 +64,11 @@ Get-FileHash -LiteralPath '.\IslandAtlas-Launcher.exe' -Algorithm SHA256
 
 ### 目前的測試結果
 
-在 i9-13900K、RTX 4090、驅動 610.88 上，用 Beta v2.4 封裝版沿臺北忠孝東路往返 15 分鐘。視窗 1600 × 900、平衡畫質、上限 60 fps。原生視窗記錄 54,022 個畫面提交間隔，平均 60.00 fps。中位 16.61 ms，第 95 百分位 21.26 ms，第 99 百分位 23.32 ms，最慢 46.49 ms，沒有超過 50 ms 的間隔。每分鐘取樣均未觸發方塊人回退。
+在 i9-13900K、RTX 4090、驅動 610.88 上，用 Beta v2.4.1 封裝版沿臺北忠孝東路往返 15 分鐘。視窗 1600 × 900、平衡畫質、上限 60 fps。原生視窗記錄 54,021 個畫面提交間隔，平均 59.99 fps。中位 16.59 ms，第 95 百分位 21.43 ms，第 99 百分位 23.47 ms，最慢 47.19 ms，沒有超過 50 ms 的間隔。每分鐘取樣均未觸發方塊人回退。
 
-同一路線 v2.3 的第 99 百分位是 23.46 ms，最慢 45.78 ms，沒有超過 50 ms 的間隔。這組數據只反映這台電腦的這條路線，單次最慢幀會受背景活動與記憶體回收影響。
+同一路線 v2.4 的第 99 百分位是 23.32 ms，最慢 46.49 ms，沒有超過 50 ms 的間隔。這組數據只反映這台電腦的這條路線，單次最慢幀會受背景活動與記憶體回收影響。
+
+步行測試時另有 GitHub 檔案傳輸。在同一台電腦分別測試四檔畫質，合計進出交談 48 次。交談期間的 2,251 個取樣間隔中，流暢模式曾有一次達 52.5 ms。
 
 無法在所有硬體、場景和視窗模式保證相同結果。首次進入新環境的素材初始化、不同駕駛路線、顯示器更新率和背景負載都會影響體感。
 
