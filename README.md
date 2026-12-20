@@ -1,16 +1,29 @@
 # 全覽台灣 · IslandAtlas
 
-**Windows PC　／　Beta v2.0　／　繁體中文**
+**Windows PC　／　Beta v2.1　／　繁體中文**
 
-雨下得正大。忠孝東路上，有人問你願不願意陪他走一小段。走到路口，他又折了回去。
+在猴硐等下一班車的空檔，走過貓橋，和旅伴在貓臉燈籠底下拍一張照。
 
-**[下載 Windows x64 完整版（ZIP，422.3 MiB）](https://github.com/Salmon-AIGC/IslandAtlas/releases/download/beta-v2.0/IslandAtlas-Beta-v2.0-Windows-x64.zip)**　·　[版本說明](https://github.com/Salmon-AIGC/IslandAtlas/releases/tag/beta-v2.0)　·　[SHA-256 校驗檔](https://github.com/Salmon-AIGC/IslandAtlas/releases/download/beta-v2.0/SHA256SUMS.txt)
+**[下載 Windows x64 完整版（ZIP，422.4 MiB）](https://github.com/Salmon-AIGC/IslandAtlas/releases/download/beta-v2.1/IslandAtlas-Beta-v2.1-Windows-x64.zip)**　·　[版本說明](https://github.com/Salmon-AIGC/IslandAtlas/releases/tag/beta-v2.1)　·　[SHA-256 校驗檔](https://github.com/Salmon-AIGC/IslandAtlas/releases/download/beta-v2.1/SHA256SUMS.txt)
 
 下載一個 Windows ZIP 就能玩。完整解壓縮後開啟 **IslandAtlas.exe**。遊戲已包含地圖、角色和故事，日常探索與主線皆可離線遊玩。
 
 ![福隆傍晚的石花凍攤和站前街景，Windows 實機畫面](screenshots/fulong.png)
 
 *福隆，傍晚五點。遊戲內第一人稱實拍。地圖 © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright)。*
+
+## 這次，換你也站進照片裡
+
+走到旅伴身邊，按 **P** 再按 **G**。她們會靠過來一起取景。可以讓大家揮手、把鏡頭轉成直幅，或退遠一點把山和橋都留下。按 **R** 重新取景，按 **空白鍵** 拍照。看完再決定要不要收進底片盒。
+
+<details>
+<summary>打開一張猴硐的合照，包含旅伴後期造型</summary>
+
+![貓橋前的四人合照，遠處可見山稜](screenshots/houtong.jpg)
+
+*直接取自遊戲內相簿。地圖 © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright)。*
+
+</details>
 
 ## 選一段旅程
 
@@ -24,7 +37,7 @@
 
 ![標題畫面的旅伴圖鑑，Gemini 貓娘斜側近拍](screenshots/gemini.png)
 
-*旅伴圖鑑實拍。按 V 切換正面、斜側和側面，X 換邊，1 至 3 換光。*
+*旅伴圖鑑實拍。這一版重新調整三位旅伴的臉部輪廓、眼神和髮型。按 V 切換正面、斜側和側面，X 換邊，1 至 3 換光。*
 
 靠近人物按 **E** 交談，按 **J** 找下一站。完成任一位旅伴的首卷後，按 **N** 打開長篇《歸途》。每位旅伴各有十二章，三條路在《還有一班車》的十二章合流。走完一章，記得回信箋逛逛，還能玩一局、讀一封回信。
 
@@ -41,6 +54,6 @@
 
 ## 地圖與來源
 
-[下載獨立地理資料包（可選）](https://github.com/Salmon-AIGC/IslandAtlas/releases/download/beta-v2.0/IslandAtlas-MapData-Beta-v2.0.zip)　·　[OpenStreetMap](https://www.openstreetmap.org/copyright)　·　[Overture Maps](https://overturemaps.org/)　·　[交通部觀光署景點資料](https://data.gov.tw/dataset/7777)
+[下載獨立地理資料包（可選）](https://github.com/Salmon-AIGC/IslandAtlas/releases/download/beta-v2.1/IslandAtlas-MapData-Beta-v2.1.zip)　·　[OpenStreetMap](https://www.openstreetmap.org/copyright)　·　[Overture Maps](https://overturemaps.org/)　·　[交通部觀光署景點資料](https://data.gov.tw/dataset/7777)
 
 本倉庫提供 Windows PC 版下載與玩家指南。地圖包內有機讀資料、步行路網、取材記錄、來源及讀取工具。OpenStreetMap 衍生資料庫以 [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/) 提供。請參閱隨附的「資料與授權.txt」及「來源」資料夾，分別確認每份資料的條件。角色、劇情、音樂及其他獨立創作各有其權利歸屬。
