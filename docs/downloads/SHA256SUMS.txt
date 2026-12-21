@@ -1,0 +1,2 @@
+fc59c10e106c2d7eedb6803daf5e1f5626df399d33f5a71f8bfd748907437413  IslandAtlas-Launcher.exe
+5d023760ee460d87d0db7a66de4fd2c012c2c6cb25a45c5d681d085c1e2f946f  IslandAtlas-Launcher.zip

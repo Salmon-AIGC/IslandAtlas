@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>全覽台灣 IslandAtlas｜Windows PC 版下載</title>
+  <meta name="description" content="下載《全覽台灣》Windows 啟動器，搭列車、騎單車，和三位旅伴一起探索台灣。提供免登入下載、ZIP 備援、安裝指南與檔案校驗。">
+  <meta name="theme-color" content="#0d302e">
+  <meta property="og:title" content="全覽台灣 IslandAtlas｜Windows PC 版下載">
+  <meta property="og:description" content="從福隆的月台到猴硐的貓橋，搭上下一班列車，寫下你的環島故事。">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://salmon-aigc.github.io/IslandAtlas/">
+  <meta property="og:image" content="https://salmon-aigc.github.io/IslandAtlas/assets/coast.jpg">
+  <meta property="og:image:alt" content="全覽台灣主視覺，橘色列車沿著山海交界駛來">
+  <link rel="canonical" href="https://salmon-aigc.github.io/IslandAtlas/">
+  <link rel="icon" href="assets/island.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/island-title.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="island.css">
+  <script defer src="island.js"></script>
+</head>
+<body>
+  <svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
+    <symbol id="external" viewBox="0 0 24 24"><path d="M6 18 18 6M7 6h11v11"/></symbol>
+    <symbol id="down" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-4"/></symbol>
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+    <symbol id="windows" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M1 3.8 10 2.55V11H1zm10.6-1.46L23 .75V11H11.6zM1 12.6h9v8.8l-9-1.28zm10.6 0H23v10.6l-11.4-1.58z"/></symbol>
+    <symbol id="rail" viewBox="0 0 28 28"><rect x="5" y="2" width="18" height="20" rx="5"/><path d="M5 14h18M10 6h8M9 22l-3 4m13-4 3 4M9 18h1m8 0h1"/></symbol>
+  </svg>
+  <main>
+    <div class="cover" id="download">
+      <header class="wrap">
+        <a href="#download" class="brand" aria-label="全覽台灣首頁"><img src="assets/island.svg" width="44" height="44" alt=""><span>ISLAND ATLAS</span></a>
+        <nav aria-label="主選單">
+          <a href="#install">安裝指南</a>
+          <a href="#shots">實機畫面</a>
+          <a href="#help">下載協助</a>
+          <a class="repo" href="https://github.com/Salmon-AIGC/IslandAtlas">GitHub <svg aria-hidden="true"><use href="#external"/></svg></a>
+        </nav>
+      </header>
+      <div class="intro wrap">
+        <div class="edition"><svg aria-hidden="true"><use href="#rail"/></svg><span>WINDOWS PC</span><span class="dot"></span><a href="https://github.com/Salmon-AIGC/IslandAtlas/releases/tag/beta-v2.4.1" aria-label="Beta v2.4.1 版本紀錄">Beta v2.4.1</a></div>
+        <h1>全覽台灣</h1>
+        <p class="tagline">在下一站，遇見陪你環島的人。</p>
+        <div class="actions">
+          <a class="primary" href="downloads/IslandAtlas-Launcher.exe" download="IslandAtlas-Launcher.exe">
+            <svg class="win" aria-hidden="true"><use href="#windows"/></svg>
+            <span>下載 Windows 啟動器<small>EXE　·　550.4 KB</small></span>
+            <svg class="down" aria-hidden="true"><use href="#down"/></svg>
+          </a>
+          <a class="backup" href="https://raw.githubusercontent.com/Salmon-AIGC/IslandAtlas/main/docs/downloads/IslandAtlas-Launcher.zip" download="IslandAtlas-Launcher.zip"><svg aria-hidden="true"><use href="#down"/></svg>備用下載 ZIP</a>
+        </div>
+        <p class="spec">Windows 10 / 11（64 位元）<span>首次下載遊戲 443.1 MB</span></p>
+        <a class="help" href="#network">下載失敗或出現 SSL 錯誤？<svg aria-hidden="true"><use href="#arrow"/></svg></a>
+      </div>
+      <div class="edge wrap">
+        <a href="#install"><span aria-hidden="true">↓</span> 安裝指南</a>
+        <small>海線晨光　／　遊戲主視覺</small>
+      </div>
+    </div>
+    <section class="wrap guide" id="install">
+      <h2>第一次出發</h2>
+      <ol>
+        <li><h3>開啟啟動器</h3><p>在下載資料夾找到 <bdi>IslandAtlas-Launcher.exe</bdi>。如果選了 ZIP，請先解壓縮，再開啟裡面的同名檔案。</p></li>
+        <li><h3>選擇安裝位置</h3><p>按「下載並遊玩」，啟動器會從 GitHub 下載遊戲並逐檔校驗。建議預留 3 GB，地圖已包含在內。</p></li>
+        <li><h3>開始旅程</h3><p>到標題畫面選「主線旅程」或「自由探索」。下次開啟同一個啟動器，就能檢查更新並繼續存檔。</p></li>
+      </ol>
+      <p class="hint">啟動器尚無 Windows 發行者簽章。請保留系統防護，開啟前先<a href="#verify">核對檔案</a>。</p>
+    </section>
+    <section class="gallery" id="shots">
+      <div class="wrap">
+        <h2>旅途剪影 <small>PC 版實機畫面</small></h2>
+        <div class="frames">
+          <a href="assets/fulong.png"><img src="assets/fulong.png" alt="福隆站前的石花凍攤和傍晚的街景" width="1600" height="900" loading="lazy"><span>福隆 · 站前的石花凍</span></a>
+          <a href="assets/gemini.png"><img src="assets/gemini.png" alt="在貓橋上和 Gemini 貓娘交談" width="1600" height="900" loading="lazy"><span>猴硐 · 貓橋上的相遇</span></a>
+          <a href="assets/houtong.jpg"><img src="assets/houtong.jpg" alt="玩家和三位旅伴在猴硐的遊戲內合照" width="1536" height="1024" loading="lazy"><span>旅伴 · 四個人的合照</span></a>
+        </div>
+      </div>
+    </section>
+    <section class="wrap questions" id="help">
+      <h2>下載協助</h2>
+      <div>
+        <details id="network">
+          <summary>出現 ERR_SSL_PROTOCOL_ERROR，或按下載沒有反應？</summary>
+          <p>先試 <a href="downloads/IslandAtlas-Launcher.zip" download>本站 ZIP</a>，或改用 <a href="https://raw.githubusercontent.com/Salmon-AIGC/IslandAtlas/main/docs/downloads/IslandAtlas-Launcher.zip" download>GitHub Raw 備用 ZIP</a>。兩個壓縮檔都只含同一支啟動器，解壓後開啟 IslandAtlas-Launcher.exe。</p>
+          <p>若連線仍失敗，確認裝置日期與時間，換用另一個可信任的網路重試。請勿略過憑證警告或關閉防護。也可以查看 <a href="https://github.com/Salmon-AIGC/IslandAtlas/releases/tag/launcher-v1.0.0">GitHub 原始發行頁</a>。</p>
+        </details>
+        <details id="verify">
+          <summary>如何確認下載的啟動器正確？</summary>
+          <p>啟動器 v1.0.0 大小為 550,400 位元組。在 EXE 所在資料夾開啟 PowerShell，執行以下指令。</p>
+          <code>Get-FileHash -LiteralPath '.&#92;IslandAtlas-Launcher.exe' -Algorithm SHA256</code>
+          <p>將結果與下方 SHA-256 逐字比對，英文字母大小寫不影響比對。若不相符，請勿執行。</p>
+          <code>fc59c10e106c2d7eedb6803daf5e1f5626df399d33f5a71f8bfd748907437413</code>
+          <p><a href="downloads/SHA256SUMS.txt">檢視 EXE 和 ZIP 的校驗值</a></p>
+        </details>
+        <details id="requirements">
+          <summary>我的電腦可以玩嗎？</summary>
+          <p>需要 Windows 10 或 11（64 位元）、支援 OpenGL 4.3 的顯示卡、<a href="https://dotnet.microsoft.com/en-us/download/dotnet-framework/net48">.NET Framework 4.8</a> 與 <a href="https://developer.microsoft.com/en-us/microsoft-edge/webview2/#download-section">Microsoft Edge WebView2 Evergreen</a>。手機無法執行 Windows 啟動器。</p>
+        </details>
+        <details id="repair">
+          <summary>啟動器已開啟，但遊戲下載中斷怎麼辦？</summary>
+          <p>首次安裝需要連上 GitHub。重新開啟啟動器，若伺服器支援就會接續下載。已安裝的玩家可在檔案校驗通過後選擇「離線遊玩」。遺失檔案時，請先結束遊戲，再按「驗證與修復」。</p>
+          <p>若仍然失敗，可在<a href="https://github.com/Salmon-AIGC/IslandAtlas/issues">問題回報頁面</a>附上錯誤文字，註明是在下載啟動器或安裝遊戲時發生。請遮住個人資料和金鑰。</p>
+        </details>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap">
+      <strong>ISLAND ATLAS</strong>
+      <a href="https://github.com/Salmon-AIGC/IslandAtlas/blob/main/docs/windows.md">完整安裝手冊</a>
+      <a href="https://github.com/Salmon-AIGC/IslandAtlas/blob/main/docs/story-play.md">遊玩指南</a>
+      <a href="https://github.com/Salmon-AIGC/IslandAtlas/releases/tag/beta-v2.4.1">版本紀錄</a>
+      <a href="https://www.openstreetmap.org/copyright">地圖 © OpenStreetMap contributors</a>
+      <a href="#download">回到下載 ↑</a>
+    </div>
+  </footer>
+  <dialog id="viewer" aria-label="實機畫面"><form method="dialog"><button autofocus aria-label="關閉大圖">×</button></form><img alt=""><p aria-live="polite"></p></dialog>
+</body>
+</html>
