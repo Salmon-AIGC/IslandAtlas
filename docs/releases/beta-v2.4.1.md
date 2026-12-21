@@ -2,7 +2,7 @@
 
 ## 髮梢與視線
 
-**[下載 Windows 啟動器](https://github.com/Salmon-AIGC/IslandAtlas/releases/download/launcher-v1.0.0/IslandAtlas-Launcher.exe)**。已安裝的玩家可以直接開啟啟動器檢查更新。
+**[前往官網下載 Windows 啟動器](https://salmon-aigc.github.io/IslandAtlas/)**。已安裝的玩家可以直接開啟啟動器檢查更新。
 
 本頁存放供啟動器取用的遊戲資源（422.6 MiB）。MapData 是獨立提供的地理資料，已隨遊戲安裝。
 

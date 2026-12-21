@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="88" viewBox="0 0 520 88">
+ <rect fill="#ffca70" width="520" height="88" rx="13"/>
+ <g fill="#103633">
+  <path d="M25 29l14-2v15H25zm17-2.4 19-2.7V42H42zM25 45h14v15l-14-2zm17 0h19v18l-19-2.7z"/>
+  <text x="84" y="43" font-family="Microsoft JhengHei, PingFang TC, Noto Sans CJK TC, sans-serif" font-size="25" font-weight="700">前往官網下載 Windows 啟動器</text>
+  <text x="85" y="67" font-family="Arial,sans-serif" font-size="14" letter-spacing="1.6">ISLAND ATLAS  /  WINDOWS 10 &amp; 11  ·  x64</text>
+ </g>
+ <path d="M468 34h17v17m0-17-21 21" stroke="#103633" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+</svg>

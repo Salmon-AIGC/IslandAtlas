@@ -1,6 +1,10 @@
 # Windows PC 安裝手冊 · Beta v2.4.1
 
-[下載 Windows 啟動器](https://github.com/Salmon-AIGC/IslandAtlas/releases/download/launcher-v1.0.0/IslandAtlas-Launcher.exe)　·　[更新紀錄](https://github.com/Salmon-AIGC/IslandAtlas/releases/tag/beta-v2.4.1)　·　[第一次出發](story-play.md)
+[前往官網下載 Windows 啟動器](https://salmon-aigc.github.io/IslandAtlas/)　·　[更新紀錄](https://github.com/Salmon-AIGC/IslandAtlas/releases/tag/beta-v2.4.1)　·　[第一次出發](story-play.md)
+
+[直接下載 EXE](https://salmon-aigc.github.io/IslandAtlas/downloads/IslandAtlas-Launcher.exe)　·　[備用 ZIP](https://raw.githubusercontent.com/Salmon-AIGC/IslandAtlas/main/docs/downloads/IslandAtlas-Launcher.zip)　·　[本站 ZIP](https://salmon-aigc.github.io/IslandAtlas/downloads/IslandAtlas-Launcher.zip)
+
+如遇 `ERR_SSL_PROTOCOL_ERROR`，可從上方另一個網域下載 ZIP，解壓後核對啟動器的 SHA-256。請勿略過憑證警告。
 
 ## 安裝與存檔
 
