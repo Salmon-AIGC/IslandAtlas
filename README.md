@@ -1,6 +1,6 @@
 # 全覽台灣 · IslandAtlas
 
-**Windows PC　／　Beta v2.5.1　／　繁體中文**
+**Windows PC　／　Beta v2.6　／　繁體中文**
 
 [![前往全覽台灣官網下載 Windows 啟動器](docs/assets/download.svg)](https://salmon-aigc.github.io/IslandAtlas/)
 
@@ -16,7 +16,13 @@
 
 *福隆，傍晚五點。遊戲內第一人稱實拍。地圖 © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright)。*
 
-[Beta v2.5.1 更新紀錄](https://github.com/Salmon-AIGC/IslandAtlas/releases/tag/beta-v2.5.1)
+[Beta v2.6 更新紀錄](https://github.com/Salmon-AIGC/IslandAtlas/releases/tag/beta-v2.6)
+
+## 步履如風
+
+每一檔畫質都能獨立開關垂直同步，FPS 上限新增「無限制」。如果你有高更新率螢幕，現在可以自由選擇想要的流暢度。
+
+[設定與本機實測](docs/releases/beta-v2.6.md)
 
 ## 借過一下
 

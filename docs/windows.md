@@ -1,6 +1,6 @@
-# Windows PC 安裝手冊 · Beta v2.5.1
+# Windows PC 安裝手冊 · Beta v2.6
 
-[前往官網下載 Windows 啟動器](https://salmon-aigc.github.io/IslandAtlas/)　·　[更新紀錄](https://github.com/Salmon-AIGC/IslandAtlas/releases/tag/beta-v2.5.1)　·　[第一次出發](story-play.md)
+[前往官網下載 Windows 啟動器](https://salmon-aigc.github.io/IslandAtlas/)　·　[更新紀錄](https://github.com/Salmon-AIGC/IslandAtlas/releases/tag/beta-v2.6)　·　[第一次出發](story-play.md)
 
 [直接下載 EXE](https://salmon-aigc.github.io/IslandAtlas/downloads/IslandAtlas-Launcher.exe)　·　[備用 ZIP](https://raw.githubusercontent.com/Salmon-AIGC/IslandAtlas/main/docs/downloads/IslandAtlas-Launcher.zip)　·　[本站 ZIP](https://salmon-aigc.github.io/IslandAtlas/downloads/IslandAtlas-Launcher.zip)
 
@@ -29,7 +29,12 @@
 - 按 **J** 選追蹤目標，**N** 翻長篇故事。金色星星顯示目的地方位，螢幕邊緣的星星提醒你轉身。需要繞路時，請跟著地面導引走到能通行的入口。
 - 按 **K** 打開旅行穿搭，可換造型、調色與查看背面。選「穿上」保留在這份人生，取消則恢復原來的裝扮。
 - 在「主線配音（離線合成）」選標準、輕聲或僅字幕。對白旁的按鈕能暫停或重播。配音已隨遊戲安裝，不用輸入金鑰。
-- 手選極致會關閉動態降畫質。若出現延遲，改回自動偵測。人車密度、顯示距離可另行指定。支援 DXR 1.1 的裝置可加開硬體光追，計算近處靜態地物的天空遮蔽與日照。
+- 垂直同步（VSync）預設開啟，能減少畫面撕裂。在 60 Hz 螢幕上，開啟時通常只會顯示每秒 60 幀。想讓遊戲全速運算，請關閉垂直同步，並將「FPS 上限」設為「無限制」，再按「套用設定」。這可能會增加耗電或產生撕裂。
+- 自動偵測最高選用「精細」。只有手動選取「極致」才會啟用最高畫質，並停用動態降畫質。你選的同步與幀率設定仍然有效。
+- 遊戲會根據可用記憶體，按需保留最近用過的地圖與已驗證的素材，總預算最高 32 GiB。記憶體吃緊時會收回快取。可改用「節省記憶體」或選擇 8、16、32 GiB 預算。這是快取與常駐資料的規劃值，工作管理員顯示的用量會隨場景變化。
+- 混合架構 CPU 預設優先讓遊戲的場景運算使用效能核心。也能在「處理器排程」改選「由 Windows 決定」。
+- 改善臺北車站等人多的站前路段。行人在兩條人行通道匯合時會讓出位置，減少原地卡住、相互穿過或來回掉頭的情況。
+- 若出現延遲，改回自動偵測。人車密度、顯示距離可另行指定。支援 DXR 1.1 的裝置可加開硬體光追，計算近處靜態地物的天空遮蔽與日照。
 
 ### 在旅途中看表情
 
@@ -55,11 +60,11 @@ Get-FileHash -LiteralPath '.\IslandAtlas-Launcher.exe' -Algorithm SHA256
 
 啟動器 1.0.0 的 SHA-256 為 `fc59c10e106c2d7eedb6803daf5e1f5626df399d33f5a71f8bfd748907437413`。啟動器和遊戲 EXE 尚無 Windows Authenticode 發行者簽章，請保持系統安全保護開啟。若來源或校驗值不符，請勿執行。
 
-啟動器先驗證遊戲清單的發行簽章，再核對下載大小和整包 SHA-256，解壓後逐一檢查所有檔案，再由遊戲本體複核世界與路網。Beta v2.5.1 遊戲包的 SHA-256 為 `cbc57bdd2804c21cc5076ccfc3585f0e30d6aa49032a4be4266a16815af5e8f2`。只有完成這些步驟後，啟動器才會把新版本設為目前版本。
+啟動器先驗證遊戲清單的發行簽章，再核對下載大小和整包 SHA-256，解壓後逐一檢查所有檔案，再由遊戲本體複核世界與路網。Beta v2.6 遊戲包的 SHA-256 為 `8c2cd9b7751a6f592627e5eeb2a72173bab2da0f786fea8ebaabe1b8ebef1fa4`。只有完成這些步驟後，啟動器才會把新版本設為目前版本。
 
 ### 地理資料與授權
 
-遊戲已含完整地理資料。如需研究或再利用，請見[發行頁的 MapData 附件](https://github.com/Salmon-AIGC/IslandAtlas/releases/tag/beta-v2.5.1)與其中的資料來源和授權。© [OpenStreetMap contributors](https://www.openstreetmap.org/copyright)。
+遊戲已含完整地理資料。如需研究或再利用，請見[發行頁的 MapData 附件](https://github.com/Salmon-AIGC/IslandAtlas/releases/tag/beta-v2.6)與其中的資料來源和授權。© [OpenStreetMap contributors](https://www.openstreetmap.org/copyright)。
 
 ## 執行環境與畫質
 
@@ -73,6 +78,17 @@ Get-FileHash -LiteralPath '.\IslandAtlas-Launcher.exe' -Algorithm SHA256
 | 建議 | 第七代 Intel Core i7 | GeForce GTX 1060 | 穩定 60 fps |
 
 兩組目標配備仍待實機驗證。程式會要求高效能顯卡，實際使用的裝置由驅動與系統決定。若「設定」顯示錯誤的裝置，在 Windows 圖形設定中為 `IslandAtlas.exe` 選擇高效能顯卡，再啟動遊戲。幀率低時可選流暢、720p、30 fps 和動態調整，再依需要調低陰影、人車密度和顯示距離。
+
+### Beta v2.6 實測
+
+本機使用 i9-13900K、RTX 4090，1920 × 1080 全螢幕，精細畫質固定以 2560 × 1440 繪製，垂直同步關閉、FPS 無限制。兩個場景各連續測試 15 分鐘。
+
+| 場景 | 平均 fps | 1% Low fps |
+| --- | ---: | ---: |
+| 臺北忠孝東路往返步行 | 274.53 | 160.30 |
+| 臺北車站南廣場，轉動視角觀察人群 | 166.30 | 100.60 |
+
+以原生視窗完成畫面交換的時間間隔計算，1% Low 使用最慢 1% 幀時間的平均值換算。數字反映這台電腦的繪製能力，實際可見幀數仍受螢幕更新率限制。其他硬體、光追、極致畫質與不同場景的表現會有差異。
 
 ### Beta v2.5.1 實測
 
