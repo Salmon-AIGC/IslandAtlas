@@ -1,6 +1,6 @@
 # 全覽台灣 · IslandAtlas
 
-**Windows PC　／　Beta v2.5　／　繁體中文**
+**Windows PC　／　Beta v2.5.1　／　繁體中文**
 
 [![前往全覽台灣官網下載 Windows 啟動器](docs/assets/download.svg)](https://salmon-aigc.github.io/IslandAtlas/)
 
@@ -16,7 +16,11 @@
 
 *福隆，傍晚五點。遊戲內第一人稱實拍。地圖 © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright)。*
 
-[Beta v2.5 更新紀錄](https://github.com/Salmon-AIGC/IslandAtlas/releases/tag/beta-v2.5)
+[Beta v2.5.1 更新紀錄](https://github.com/Salmon-AIGC/IslandAtlas/releases/tag/beta-v2.5.1)
+
+## 借過一下
+
+Beta v2.5.1 改善車站廣場與窄人行道上的人潮互卡，也修正福隆站前買完便當的顧客被車尾擋住的問題。
 
 ## 一起上路
 
@@ -24,7 +28,7 @@
 
 ![和旅伴一起騎車](docs/assets/isle25-ride.png)
 
-[Beta v2.5 遊玩提示](docs/releases/beta-v2.5.md) · 中文合成配音可離線播放。設定可切換僅字幕、街上人車密度、顯示距離與近景硬體光追。
+[遊玩提示與鍵盤操作](docs/releases/beta-v2.5.md) · 中文合成配音可離線播放。設定可切換僅字幕、街上人車密度、顯示距離與近景硬體光追。
 
 ## 留住這一眼
 

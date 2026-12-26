@@ -1,6 +1,6 @@
-# Windows PC 安裝手冊 · Beta v2.5
+# Windows PC 安裝手冊 · Beta v2.5.1
 
-[前往官網下載 Windows 啟動器](https://salmon-aigc.github.io/IslandAtlas/)　·　[更新紀錄](https://github.com/Salmon-AIGC/IslandAtlas/releases/tag/beta-v2.5)　·　[第一次出發](story-play.md)
+[前往官網下載 Windows 啟動器](https://salmon-aigc.github.io/IslandAtlas/)　·　[更新紀錄](https://github.com/Salmon-AIGC/IslandAtlas/releases/tag/beta-v2.5.1)　·　[第一次出發](story-play.md)
 
 [直接下載 EXE](https://salmon-aigc.github.io/IslandAtlas/downloads/IslandAtlas-Launcher.exe)　·　[備用 ZIP](https://raw.githubusercontent.com/Salmon-AIGC/IslandAtlas/main/docs/downloads/IslandAtlas-Launcher.zip)　·　[本站 ZIP](https://salmon-aigc.github.io/IslandAtlas/downloads/IslandAtlas-Launcher.zip)
 
@@ -55,11 +55,11 @@ Get-FileHash -LiteralPath '.\IslandAtlas-Launcher.exe' -Algorithm SHA256
 
 啟動器 1.0.0 的 SHA-256 為 `fc59c10e106c2d7eedb6803daf5e1f5626df399d33f5a71f8bfd748907437413`。啟動器和遊戲 EXE 尚無 Windows Authenticode 發行者簽章，請保持系統安全保護開啟。若來源或校驗值不符，請勿執行。
 
-啟動器先驗證遊戲清單的發行簽章，再核對下載大小和整包 SHA-256，解壓後逐一檢查所有檔案，再由遊戲本體複核世界與路網。Beta v2.5 遊戲包的 SHA-256 為 `9a0c6b61cbf2c944fb9faf4f71dd11f21a471b88b32d290510f259b72fb3847d`。只有完成這些步驟後，啟動器才會把新版本設為目前版本。
+啟動器先驗證遊戲清單的發行簽章，再核對下載大小和整包 SHA-256，解壓後逐一檢查所有檔案，再由遊戲本體複核世界與路網。Beta v2.5.1 遊戲包的 SHA-256 為 `cbc57bdd2804c21cc5076ccfc3585f0e30d6aa49032a4be4266a16815af5e8f2`。只有完成這些步驟後，啟動器才會把新版本設為目前版本。
 
 ### 地理資料與授權
 
-遊戲已含完整地理資料。如需研究或再利用，請見[發行頁的 MapData 附件](https://github.com/Salmon-AIGC/IslandAtlas/releases/tag/beta-v2.5)與其中的資料來源和授權。© [OpenStreetMap contributors](https://www.openstreetmap.org/copyright)。
+遊戲已含完整地理資料。如需研究或再利用，請見[發行頁的 MapData 附件](https://github.com/Salmon-AIGC/IslandAtlas/releases/tag/beta-v2.5.1)與其中的資料來源和授權。© [OpenStreetMap contributors](https://www.openstreetmap.org/copyright)。
 
 ## 執行環境與畫質
 
@@ -73,6 +73,10 @@ Get-FileHash -LiteralPath '.\IslandAtlas-Launcher.exe' -Algorithm SHA256
 | 建議 | 第七代 Intel Core i7 | GeForce GTX 1060 | 穩定 60 fps |
 
 兩組目標配備仍待實機驗證。程式會要求高效能顯卡，實際使用的裝置由驅動與系統決定。若「設定」顯示錯誤的裝置，在 Windows 圖形設定中為 `IslandAtlas.exe` 選擇高效能顯卡，再啟動遊戲。幀率低時可選流暢、720p、30 fps 和動態調整，再依需要調低陰影、人車密度和顯示距離。
+
+### Beta v2.5.1 實測
+
+在 i9-13900K、RTX 4090、驅動 610.88 上，沿臺北忠孝東路往返 15 分鐘。視窗 1600 × 900、平衡畫質、上限 60 fps。共記錄 54,018 個原生畫面提交間隔，平均 59.99 fps。中位 16.61 ms，第 95 百分位 21.54 ms，最長 46.80 ms。這次測試未發生人物降級。結果僅代表這部電腦和這條路線，較舊顯示卡的幀率仍待實測。
 
 ### Beta v2.5 實測
 
