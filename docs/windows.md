@@ -1,6 +1,6 @@
-# Windows PC 安裝手冊 · Beta v2.4.1
+# Windows PC 安裝手冊 · Beta v2.5
 
-[前往官網下載 Windows 啟動器](https://salmon-aigc.github.io/IslandAtlas/)　·　[更新紀錄](https://github.com/Salmon-AIGC/IslandAtlas/releases/tag/beta-v2.4.1)　·　[第一次出發](story-play.md)
+[前往官網下載 Windows 啟動器](https://salmon-aigc.github.io/IslandAtlas/)　·　[更新紀錄](https://github.com/Salmon-AIGC/IslandAtlas/releases/tag/beta-v2.5)　·　[第一次出發](story-play.md)
 
 [直接下載 EXE](https://salmon-aigc.github.io/IslandAtlas/downloads/IslandAtlas-Launcher.exe)　·　[備用 ZIP](https://raw.githubusercontent.com/Salmon-AIGC/IslandAtlas/main/docs/downloads/IslandAtlas-Launcher.zip)　·　[本站 ZIP](https://salmon-aigc.github.io/IslandAtlas/downloads/IslandAtlas-Launcher.zip)
 
@@ -8,8 +8,8 @@
 
 ## 安裝與存檔
 
-1. 在同一 Windows 帳戶開啟 **IslandAtlas-Launcher.exe**。第一次可用「選擇安裝位置」指定可寫入的本機資料夾，選取的資料夾下會建立 `IslandAtlasGames`。預設在 `%LOCALAPPDATA%\IslandAtlas\Launcher`。請保留這個啟動器，本版遊戲安裝後約 515.7 MB，首次安裝含暫存約需 966.8 MB。更新時會先保留上一版，建議預留 3 GB 供更新和相片使用。
-2. 按「下載並遊玩」。GitHub 會傳送 443.1 MB 遊戲資源，啟動器自動解壓、校驗、啟動。下載時可暫停再繼續。地圖、角色和主線都已包含，無須額外下載地圖包。
+1. 在同一 Windows 帳戶開啟 **IslandAtlas-Launcher.exe**。第一次可用「選擇安裝位置」指定可寫入的本機資料夾，選取的資料夾下會建立 `IslandAtlasGames`。預設在 `%LOCALAPPDATA%\IslandAtlas\Launcher`。請保留這個啟動器，本版遊戲安裝後約 663.9 MB，首次安裝含暫存約需 1.26 GB。更新時會先保留上一版，建議預留 3 GB 供更新和相片使用。
+2. 按「下載並遊玩」。GitHub 會傳送 589.0 MB 遊戲資源，啟動器自動解壓、校驗、啟動。下載時可暫停再繼續。地圖、角色和主線都已包含，無須額外下載地圖包。
 3. 開啟啟動器時會查一次版本，按遊玩時還會再查。出現「更新並遊玩」時，按一下即可下載新版本。以往手動解壓的版本保留在原處，第一次使用啟動器需要建立它自己的安裝，以後可沿用該位置。
 4. 安裝後先到「設定」檢查顯示卡和自動偵測結果。選「主線旅程」或「自由探索」。回到標題再關閉遊戲，避免中斷存檔。
 
@@ -22,6 +22,14 @@
 - 若檔案遺失或損壞，請結束執行中的遊戲，按「驗證與修復」。目前修復與更新會重新取得完整遊戲包。同版校驗通過時不會重複下載。
 - 顯示空間不足時，請保留存檔，釋放安裝磁碟的空間再試。遊戲安裝目錄、下載暫存與更新準備檔合計上限為 512 GB。玩家自己另存的檔案由玩家管理。
 - 從捷徑進入遊戲時，請將目標指向 `IslandAtlas-Launcher.exe`。直接執行舊版遊戲 EXE 會略過更新檢查。遊戲更新沿用同一個啟動器。如果啟動器本身有新版，請從 GitHub 首頁下載更新。
+
+### 第一次進入街景
+
+- 左鍵點街景鎖定滑鼠。按 **Alt** 放開，**Esc** 解除或返回，**F1** 開按鍵表。**WASD** 移動，**Shift** 跑，**空白鍵** 跳，**V** 或 **F5** 換視角。右下角提示可用的互動，按 **E** 操作。
+- 按 **J** 選追蹤目標，**N** 翻長篇故事。金色星星顯示目的地方位，螢幕邊緣的星星提醒你轉身。需要繞路時，請跟著地面導引走到能通行的入口。
+- 按 **K** 打開旅行穿搭，可換造型、調色與查看背面。選「穿上」保留在這份人生，取消則恢復原來的裝扮。
+- 在「主線配音（離線合成）」選標準、輕聲或僅字幕。對白旁的按鈕能暫停或重播。配音已隨遊戲安裝，不用輸入金鑰。
+- 手選極致會關閉動態降畫質。若出現延遲，改回自動偵測。人車密度、顯示距離可另行指定。支援 DXR 1.1 的裝置可加開硬體光追，計算近處靜態地物的天空遮蔽與日照。
 
 ### 在旅途中看表情
 
@@ -47,11 +55,11 @@ Get-FileHash -LiteralPath '.\IslandAtlas-Launcher.exe' -Algorithm SHA256
 
 啟動器 1.0.0 的 SHA-256 為 `fc59c10e106c2d7eedb6803daf5e1f5626df399d33f5a71f8bfd748907437413`。啟動器和遊戲 EXE 尚無 Windows Authenticode 發行者簽章，請保持系統安全保護開啟。若來源或校驗值不符，請勿執行。
 
-啟動器先驗證遊戲清單的發行簽章，再核對下載大小和整包 SHA-256，解壓後逐一檢查所有檔案，再由遊戲本體複核世界與路網。Beta v2.4.1 遊戲包的 SHA-256 為 `0f2ebf5f5400945bdf09cf8fd7f8546de32ed48fcb549feba3ae5724df2d87ba`。只有完成這些步驟後，啟動器才會把新版本設為目前版本。
+啟動器先驗證遊戲清單的發行簽章，再核對下載大小和整包 SHA-256，解壓後逐一檢查所有檔案，再由遊戲本體複核世界與路網。Beta v2.5 遊戲包的 SHA-256 為 `9a0c6b61cbf2c944fb9faf4f71dd11f21a471b88b32d290510f259b72fb3847d`。只有完成這些步驟後，啟動器才會把新版本設為目前版本。
 
 ### 地理資料與授權
 
-遊戲已含完整地理資料。如需研究或再利用，請見[發行頁的 MapData 附件](https://github.com/Salmon-AIGC/IslandAtlas/releases/tag/beta-v2.4.1)與其中的資料來源和授權。© [OpenStreetMap contributors](https://www.openstreetmap.org/copyright)。
+遊戲已含完整地理資料。如需研究或再利用，請見[發行頁的 MapData 附件](https://github.com/Salmon-AIGC/IslandAtlas/releases/tag/beta-v2.5)與其中的資料來源和授權。© [OpenStreetMap contributors](https://www.openstreetmap.org/copyright)。
 
 ## 執行環境與畫質
 
@@ -66,7 +74,13 @@ Get-FileHash -LiteralPath '.\IslandAtlas-Launcher.exe' -Algorithm SHA256
 
 兩組目標配備仍待實機驗證。程式會要求高效能顯卡，實際使用的裝置由驅動與系統決定。若「設定」顯示錯誤的裝置，在 Windows 圖形設定中為 `IslandAtlas.exe` 選擇高效能顯卡，再啟動遊戲。幀率低時可選流暢、720p、30 fps 和動態調整，再依需要調低陰影、人車密度和顯示距離。
 
-### 目前的測試結果
+### Beta v2.5 實測
+
+在 i9-13900K、RTX 4090、驅動 610.88 上，沿臺北忠孝東路往返 15 分鐘。視窗 1600 × 900、平衡畫質、上限 60 fps。54,016 個原生畫面提交間隔，平均 59.99 fps。中位 16.60 ms，第 95 百分位 21.75 ms，第 99 百分位 23.84 ms。第 96 秒附近有一次間隔達 51.35 ms。15 次每分鐘取樣均未觸發方塊人回退。
+
+這次測量針對單一路段。其他顯示卡、極致人群、硬體光追與不同地區的表現仍有差異。較舊的電腦可以先選自動偵測，再依需要調整人群密度與可視距離。
+
+### 歷史測試結果
 
 在 i9-13900K、RTX 4090、驅動 610.88 上，用 Beta v2.4.1 封裝版沿臺北忠孝東路往返 15 分鐘。視窗 1600 × 900、平衡畫質、上限 60 fps。原生視窗記錄 54,021 個畫面提交間隔，平均 59.99 fps。中位 16.59 ms，第 95 百分位 21.43 ms，第 99 百分位 23.47 ms，最慢 47.19 ms，沒有超過 50 ms 的間隔。每分鐘取樣均未觸發方塊人回退。
 

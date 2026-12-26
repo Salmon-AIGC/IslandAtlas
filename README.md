@@ -1,6 +1,6 @@
 # 全覽台灣 · IslandAtlas
 
-**Windows PC　／　Beta v2.4.1　／　繁體中文**
+**Windows PC　／　Beta v2.5　／　繁體中文**
 
 [![前往全覽台灣官網下載 Windows 啟動器](docs/assets/download.svg)](https://salmon-aigc.github.io/IslandAtlas/)
 
@@ -8,7 +8,7 @@
 
 在臺北陪人走一段雨中的忠孝東路，到福隆吃個便當。回程在猴硐下車，聽貓橋上那位女孩說說她的地圖。
 
-開啟 **IslandAtlas-Launcher.exe**，可先選擇安裝位置，再按 **下載並遊玩**。啟動器會從 GitHub 取得遊戲（443.1 MB），下載後逐檔驗證並開啟遊戲。之後用同一個啟動器開始遊戲，就能自動檢查更新。既有人生可繼續使用。
+開啟 **IslandAtlas-Launcher.exe**，可先選擇安裝位置，再按 **下載並遊玩**。啟動器會從 GitHub 取得遊戲（589.0 MB），下載後逐檔驗證並開啟遊戲。之後用同一個啟動器開始遊戲，就能自動檢查更新。既有人生可繼續使用。
 
 ![全覽台灣 Windows 啟動器，海線晨光與列車主視覺](screenshots/launcher.png)
 
@@ -16,7 +16,15 @@
 
 *福隆，傍晚五點。遊戲內第一人稱實拍。地圖 © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright)。*
 
-[Beta v2.4.1 更新紀錄](https://github.com/Salmon-AIGC/IslandAtlas/releases/tag/beta-v2.4.1)
+[Beta v2.5 更新紀錄](https://github.com/Salmon-AIGC/IslandAtlas/releases/tag/beta-v2.5)
+
+## 一起上路
+
+左鍵點一下街景就能轉動視角，按 **Alt** 叫出游標，**F1** 看按鍵。金色星星指向任務地點，地面箭頭帶你走過轉角和樓梯。按 **K** 換裝，去猴硐和貓打招呼，或跟旅伴一起騎單車去兜風。
+
+![和旅伴一起騎車](docs/assets/isle25-ride.png)
+
+[Beta v2.5 遊玩提示](docs/releases/beta-v2.5.md) · 中文合成配音可離線播放。設定可切換僅字幕、街上人車密度、顯示距離與近景硬體光追。
 
 ## 留住這一眼
 
