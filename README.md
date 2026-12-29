@@ -1,6 +1,6 @@
 # 全覽台灣 · IslandAtlas
 
-**Windows PC　／　Beta v2.7　／　繁體中文**
+**Windows PC　／　Beta v2.8　／　繁體中文**
 
 [![前往全覽台灣官網下載 Windows 啟動器](docs/assets/download.svg)](https://salmon-aigc.github.io/IslandAtlas/)
 
@@ -8,7 +8,7 @@
 
 在臺北陪人走一段雨中的忠孝東路，到福隆吃個便當。回程在猴硐下車，聽貓橋上那位女孩說說她的地圖。
 
-開啟 **IslandAtlas-Launcher.exe**，可先選擇安裝位置，再按 **下載並遊玩**。啟動器會從 GitHub 取得遊戲（611.5 MB），下載後逐檔驗證並開啟遊戲。之後用同一個啟動器開始遊戲，就能自動檢查更新。既有人生可繼續使用。
+開啟 **IslandAtlas-Launcher.exe**，可先選擇安裝位置，再按 **下載並遊玩**。啟動器會從 GitHub 取得遊戲（795.9 MB），下載後逐檔驗證並開啟遊戲。之後用同一個啟動器開始遊戲，就能自動檢查更新。既有人生可繼續使用。
 
 ![全覽台灣 Windows 啟動器，海線晨光與列車主視覺](screenshots/launcher.png)
 
@@ -16,7 +16,13 @@
 
 *福隆，傍晚五點。遊戲內第一人稱實拍。地圖 © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright)。*
 
-[Beta v2.7 更新紀錄](https://github.com/Salmon-AIGC/IslandAtlas/releases/tag/beta-v2.7)
+[Beta v2.8 更新紀錄](https://github.com/Salmon-AIGC/IslandAtlas/releases/tag/beta-v2.8)
+
+## 文山與旅伴
+
+從木柵市場坐小 10 看夜景，走進政大校園，搭貓空纜車上山。帶著旅伴找一塊空地，就能騎上龍娘從空中看台灣。按 **F3** 翻開散策手記，選好想去的地方再出發。
+
+[遊玩重點與本機實測](docs/releases/beta-v2.8.md)
 
 ## 信義散策
 
