@@ -1,6 +1,6 @@
 # 全覽台灣 · IslandAtlas
 
-**Windows PC　／　Beta v2.9　／　繁體中文**
+**Windows PC　／　Beta v2.9.1　／　繁體中文**
 
 [![前往全覽台灣官網下載 Windows 啟動器](docs/assets/download.svg)](https://salmon-aigc.github.io/IslandAtlas/)
 
@@ -16,13 +16,19 @@
 
 *福隆，傍晚五點。遊戲內第一人稱實拍。地圖 © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright)。*
 
-[Beta v2.9 更新紀錄](https://github.com/Salmon-AIGC/IslandAtlas/releases/tag/beta-v2.9)
+[Beta v2.9.1 更新紀錄](https://github.com/Salmon-AIGC/IslandAtlas/releases/tag/beta-v2.9.1)
+
+## 看風景的列車修好了
+
+緊急修正。搭車選「站站停」或「直達」不會再停在載入畫面，可以好好坐著看風景。原本的旅程可以直接接著玩。
+
+[這一版的改變與已知問題](docs/releases/beta-v2.9.1.md)
 
 ## 下水游泳與小店商品
 
 游泳和大海重新做過，水下看得到沙紋和海底，街上的小店擺滿了立體的商品。原本的旅程可以直接接著玩。
 
-[這一版的改變與已知問題](docs/releases/beta-v2.9.md)
+[Beta v2.9 的改變](docs/releases/beta-v2.9.md)
 
 ## 車站出入口與小鎮街景
 
