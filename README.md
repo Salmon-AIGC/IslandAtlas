@@ -1,6 +1,6 @@
 # 全覽台灣 · IslandAtlas
 
-**Windows PC　／　Beta v2.9.1　／　繁體中文**
+**Windows PC　／　Beta v2.10　／　繁體中文**
 
 [![前往全覽台灣官網下載 Windows 啟動器](docs/assets/download.svg)](https://salmon-aigc.github.io/IslandAtlas/)
 
@@ -8,7 +8,7 @@
 
 在臺北陪人走一段雨中的忠孝東路，到福隆吃個便當。回程在猴硐下車，聽貓橋上那位女孩說說她的地圖。
 
-開啟 **IslandAtlas-Launcher.exe**，可先選擇安裝位置，再按 **下載並遊玩**。啟動器會從 GitHub 取得遊戲（796.1 MB），下載後逐檔驗證並開啟遊戲。之後用同一個啟動器開始遊戲，就能自動檢查更新。既有人生可繼續使用。
+開啟 **IslandAtlas-Launcher.exe**，可先選擇安裝位置，再按 **下載並遊玩**。啟動器會從 GitHub 取得遊戲（796.3 MB），下載後逐檔驗證並開啟遊戲。之後用同一個啟動器開始遊戲，就能自動檢查更新。既有人生可繼續使用。
 
 ![全覽台灣 Windows 啟動器，海線晨光與列車主視覺](screenshots/launcher.png)
 
@@ -16,13 +16,19 @@
 
 *福隆，傍晚五點。遊戲內第一人稱實拍。地圖 © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright)。*
 
-[Beta v2.9.1 更新紀錄](https://github.com/Salmon-AIGC/IslandAtlas/releases/tag/beta-v2.9.1)
+[Beta v2.10 更新紀錄](https://github.com/Salmon-AIGC/IslandAtlas/releases/tag/beta-v2.10)
+
+## 沿著鐵道看台灣
+
+搭火車可以坐著看風景，旅伴就坐在旁邊或附近。窗外的小路、橋和房子整理過一遍，水溝和月台也修好了很多處。原本的旅程可以直接接著玩。
+
+[這一版的改變與已知問題](docs/releases/beta-v2.10.md)
 
 ## 看風景的列車修好了
 
 緊急修正。搭車選「站站停」或「直達」不會再停在載入畫面，可以好好坐著看風景。原本的旅程可以直接接著玩。
 
-[這一版的改變與已知問題](docs/releases/beta-v2.9.1.md)
+[Beta v2.9.1 的改變](docs/releases/beta-v2.9.1.md)
 
 ## 下水游泳與小店商品
 
